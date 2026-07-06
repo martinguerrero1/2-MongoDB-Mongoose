@@ -1,0 +1,7 @@
+{
+  "name": "02-primer-modelo",
+  "version": "1.0.0",
+  "scripts": { "start": "node index.js", "dev": "nodemon index.js" },
+  "dependencies": { "dotenv": "^16.4.5", "mongoose": "^8.5.1" },
+  "devDependencies": { "nodemon": "^3.1.4" }
+}
